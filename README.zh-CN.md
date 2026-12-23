@@ -1,5 +1,9 @@
 # opencode-boost
 
+[![npm version](https://img.shields.io/npm/v/opencode-boost.svg)](https://www.npmjs.com/package/opencode-boost)
+[![CI](https://github.com/jiuyueQ/opencode-boost/actions/workflows/ci.yml/badge.svg)](https://github.com/jiuyueQ/opencode-boost/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 面向 [OpenCode](https://opencode.ai) V2（`@opencode/plugin`）的**结构化深度思考、多视角批判审查与严格验证门禁**插件（`/boost`）。
 
 [English README](./README.md) · [规格与技术设计](./docs/SPEC.md) · [npm 发布与生态收录 PR 指南](./docs/ECOSYSTEM_PR_GUIDE.md)

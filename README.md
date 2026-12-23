@@ -1,5 +1,9 @@
 # opencode-boost
 
+[![npm version](https://img.shields.io/npm/v/opencode-boost.svg)](https://www.npmjs.com/package/opencode-boost)
+[![CI](https://github.com/jiuyueQ/opencode-boost/actions/workflows/ci.yml/badge.svg)](https://github.com/jiuyueQ/opencode-boost/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 Structured **deep thinking**, **strategic planning**, **multi-perspective critical review**, and **rigorous verification gates** (`/boost`) for [OpenCode](https://opencode.ai) V2 (`@opencode/plugin`).
 
 [中文文档](./README.zh-CN.md) · [Specification & Architecture](./docs/SPEC.md) · [Publishing & Ecosystem PR Guide](./docs/ECOSYSTEM_PR_GUIDE.md)
